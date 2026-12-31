@@ -1,9 +1,10 @@
 # License Notice
 
 Marie Wang's original work in this repository is available under the
-[MIT License](LICENSE).
+[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+License](LICENSE).
 
-The MIT License does **not** cover material that belongs to others:
+That license does **not** cover material that belongs to others:
 
 - Scenario and exercise material from the Google Cybersecurity Certificate
   program
